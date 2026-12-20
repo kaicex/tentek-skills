@@ -115,3 +115,9 @@ Prepare a controlled A/B comparison of two ad visuals and flag unintended differ
 | [Набор иконок](skills/image-icon-set/SKILL.md) | Нарисуй четыре иконки для доставки цветов — букет, курьер, календарь и подарок. |
 | [Обложка статьи](skills/image-cover/SKILL.md) | Нарисуй обложку статьи о спросе на цветы. Букет справа, слева место под заголовок. |
 | [Рекламные креативы](skills/image-ad-variants/SKILL.md) | Подготовь два варианта баннера для цветочного магазина. Поменяй только фон. |
+
+## License
+
+The [MIT License](LICENSE) covers only the skill instructions and launcher metadata in `skills/`. Images, branding, product code, browser extensions and MCP servers are excluded.
+
+Лицензия MIT распространяется только на инструкции и метаданные навыков в `skills/`. Изображения, бренды, код продуктов, расширения и MCP-серверы в неё не входят.
