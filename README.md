@@ -6,6 +6,8 @@ Nine skills for **Claude Code and Codex**. Research what people search for in Ya
 
 ## Install
 
+[Install skills and MCP together / Установить навыки вместе с MCP](https://github.com/kaicex/tentek-plugins) · Claude Code & Codex. Choose this plugin or the standalone skills below to avoid duplicate setup.
+
 Run in your project folder. Choose the skills and agents when prompted.
 
 ```sh
